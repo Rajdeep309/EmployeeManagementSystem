@@ -5,6 +5,24 @@ public class DtoEmployee {
     private String firstname;
     private String lastname;
     private String email;
+    private String city;   // new variable i added
+
+
+    public String getCity() {
+        return city;
+    }
+
+    public void setCity(String city) {
+        this.city = city;
+    }
+
+    public DtoEmployee(int id, String firstname, String lastname, String email, String city) {
+        this.id = id;
+        this.firstname = firstname;
+        this.lastname = lastname;
+        this.email = email;
+        this.city = city;
+    }
 
     public DtoEmployee() {
     }
@@ -14,6 +32,7 @@ public class DtoEmployee {
         this.firstname = firstname;
         this.lastname = lastname;
         this.email = email;
+
     }
 
     public int getId() {

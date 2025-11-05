@@ -15,16 +15,31 @@ public class Employee {
     private String lastname;
     @Column(name = "email",nullable = false)
     private String email;
+    private  String city;
 
-    public Employee() {
+
+    public String getCity() {
+        return city;
     }
 
-    public Employee(int id, String firstname, String lastname, String email) {
+    public void setCity(String city) {
+        this.city = city;
+    }
+
+
+    public Employee(int id, String firstname, String lastname, String email, String city) {
         this.id = id;
         this.firstname = firstname;
         this.lastname = lastname;
         this.email = email;
+        this.city = city;
     }
+
+
+    public Employee() {
+    }
+
+
 
     public int getId() {
         return id;
