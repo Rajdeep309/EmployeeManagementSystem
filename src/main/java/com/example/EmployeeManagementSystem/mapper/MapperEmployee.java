@@ -9,7 +9,8 @@ public class MapperEmployee {
                 dtoEmployee.getId(),
                 dtoEmployee.getFirstname(),
                 dtoEmployee.getLastname(),
-                dtoEmployee.getEmail()
+                dtoEmployee.getEmail(),
+                 dtoEmployee.getCity()
         );
     }
     public static DtoEmployee mapToDtoEmployee(Employee employee){
@@ -17,7 +18,8 @@ public class MapperEmployee {
                 employee.getId(),
                 employee.getFirstname(),
                 employee.getLastname(),
-                employee.getEmail()
+                employee.getEmail(),
+                employee.getCity()
         );
     }
 
